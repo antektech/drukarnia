@@ -1,98 +1,115 @@
 <html>
   <head>
+    <meta charset="UTF-8">
+    <title>Antek TECH website</title>
     <style>
-      .website {
-        font-family: Inter;
-        color: #ffffff;
+      body {
+        font-family: Monospace;
+        color: #66ffff;
+        background-color: #0a0a0a;
         text-align: center;
-        background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxNJLgL9nGxwV1qOcxNT5axjMxM5U7XXhumbt9r-aVgQ&s=10");
       }
-      .nava {
-        font-family: Inter;
+      .red {
         color: #ffffff;
-        text-align: center;
-        background-color: #333333;
-        height: 40px;
-        width: 100px;
-        border-top-left-radius: 20px;
-        border-bottom-left-radius: 20px;
+        background-color: #ff0000;
+        border-top: 2px groove #000000;
+        border-radius: 25px;
       }
-      .navl {
-        font-family: Inter;
-        color: #ffffff;
-        text-align: center;
-        background-color: #333333;
-        height: 40px;
-        width: 100px;
-        border-top-right-radius: 20px;
-        border-bottom-right-radius: 20px;
+      hr {
+        border: 1px dotted #33ffff;
       }
-      .navl:hover {
-        font-family: Inter;
-        color: #ffffff;
-        text-align: center;
-        background-color: #666666;
-        border: 1px solid #cccccc;
+      .art {
+        border: 1px dotted #33ffff;
       }
-      .nava:hover {
-        font-family: Inter;
-        color: #ffffff;
-        text-align: center;
-        background-color: #666666;
-        border: 1px solid #cccccc;
-      }
-      .nav {
-        font-family: Inter;
-        color: #ffffff;
-        text-align: center;
-        background-color: #333333;
-        height: 40px;
+      button {
+        font-family: Monospace;
+        color: #33ffff;
+        background-color: #000000;
+        border: 2px dotted #33ffff;
+        height: 30px;
         width: 100px;
       }
-      .nav:hover {
-        font-family: Inter;
-        color: #ffffff;
-        text-align: center;
-        background-color: #666666;
-        height: 40px;
+      button:hover {
+        font-family: Monospace;
+        color: #33ccff;
+        background-color: #99ffff;
+        border: 2px dotted #33ccff;
+        height: 30px;
         width: 100px;
-        border: 1px solid #cccccc;
+      }
+      .red {
+        font-family: Monospace;
+        color: #ffffff;
+        background-color: #ff0000;
+        border: 2px dotted #990000;
+      }
+      nav {
+        text-align: center;
+      }
+      .gug {
+        font-size: 0px;
       }
     </style>
   </head>
-  <title>Drukarnia u Antka</title>
-  <body class="website">
+  <body>
+
+    <!--
+    <section class="red">  <h3 ></h3>
+      <p ></p>
+      <br></section>-->
     <header>
-      <h1>Drukarnia u Antka</h1>
-      <h3>fidgety, breloki nfc, figurki i wiele więcej</h3>
-      <h3>strona chwilowo nieaktualna</h3>
+      <script src="https://keepandroidopen.org/banner.js"></script>
+      <img src="https://archive.org/download/logoooos_202612/logoooos.png">
     </header>
+    <hr><br>
     <section>
-      <h1></h1>
-    </section>
-    <nav>
-      <button class="nava" onclick="location.href='#figety'">figety</button><button class="nav">Submit</button><button class="nav">Submit</button><button class="nav">Submit</button><button class="navl">Submit</button>
-    </nav>
-    <section id= "figety">
-      <img src=https://makerworld.bblmw.com/makerworld/model/US22246b192dd4b5/110727945/instance/plate_1.png">
-      <label>
-  <input type="checkbox" id="moj-checkbox" onchange="aktualizujStan()">
-  wybór: z kółkiem do breloka    
-</label>
-
-<!-- Tutaj wyświetli się cyfra -->
-<span id="wynik"></span>
-
-<script>
-function aktualizujStan() {
-  const checkbox = document.getElementById('moj-checkbox');
-  const wynik = document.getElementById('wynik');
-  
-  // Jeśli zaznaczony pokaż 1, w przeciwnym razie pokaż 2
-  wynik.textContent = checkbox.checked ? "tak: 2.65zł" : "2.50zł";
-}
-</script>
-
-    </section>
+      <article class="art">
+        <h2>Postęp w robieniu gry:</h2>
+        <a target="_blank" href="https://youtu.be/xliwWwzuoNI?si=exukFV_xxeofWBEs">
+          <p>Obejrzyj na </p>
+        </a><span >03.12.26</span>
+      </article><br>
+      <article class="art">
+        <h2>Zapowiedź nowej gry!</h2>
+        <h3>Nad nazwą nie myślałem ale jakiś survial</h3>
+        <span >29.11.26</span>
+      </article><br>
+      <article class="art">
+        <h2>Stop cyny i kleju</h2>
+        <h3>Do wykonania takiego stopu sa potrzebne:</h3>
+        <p style="text-align: left;">• Cyna</p>
+        <p style="text-align: left;">• Lutownica</p>
+        <p style="text-align: left;">• Pistolet do kleju na gorąco</p>
+        <p style="text-align: left;">• Laska kleju na gorąco</p>
+        <br>
+        <section class="red">
+          <h3>UWAGA!</h3>
+          <p>Nie używaj tego do lutowania!</p>
+          <p>Jest to jedynie żart! Może to uszkodzić twój sprzęt</p>
+        </section>
+        <p>1. stwórz podstawke z kleju na gorąco uzywajac pistoletu</p>
+        <p>2. Stop trochę cyny nad podstawką</p>
+        <p>3. Stop wszystko lutownicą</p>
+        <span >28.11.26</span>
+      </article><br>
+      <article class="art">
+        <h2>Dzisiaj oficjalnie potwierdzono że Linux nie wymaga prądu</h2>
+        <a target="_blank" href="https://raw.githubusercontent.com/antek-tech/antek-tech/refs/heads/main/IMG20261123205200.jpg"> <img src="https://raw.githubusercontent.com/antek-tech/antek-tech/refs/heads/main/IMG20261123205200.jpg" style="width: 100%;">
+        </a><a target="_blank" href="https://raw.githubusercontent.com/antek-tech/antek-tech/refs/heads/main/IMG20261123205208.jpg"> <img src="https://raw.githubusercontent.com/antek-tech/antek-tech/refs/heads/main/IMG20261123205208.jpg" style="width: 100%;">
+        </a><span >23.11.26</span>
+      </article><br>
+      <article class="art">
+        <h2>Kaucja Clicker oficjalnie wyszła z wersji beta</h2>
+        <a target="_blank" href="https://itch.io/e/46257702/antektech-published-kaucja-clicker">
+          <p>Zagraj już teraz</p>
+        </a><span >20.11.26</span>
+      </article><br>
+      <article class="art">
+        <h2>Uwaga! Gra platx została usunięta na żecz kaucja clicker </h2>
+        <p>Gra już dostępna na itch io</p>
+        <span >12.11.26</span>
+      </article>
+    </section><br>
+    <footer> <a target="_blank" href="tiktok.com/@antek_tech"> <button>Mój tiktok</button></a></footer><br><br>
   </body>
 </html>
